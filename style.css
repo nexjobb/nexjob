@@ -1,0 +1,270 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap');
+
+:root {
+    --bg-color: #f8fafc;
+    --card-bg: #ffffff;
+    --text-main: #0f172a;
+    --text-muted: #475569;
+    --accent-color: #2563eb;
+    --border-color: #e2e8f0;
+    --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+    --hover-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.15);
+    --glass-bg: rgba(255, 255, 255, 0.8);
+}
+
+[data-theme="dark"] {
+    --bg-color: #020617;
+    --card-bg: #0f172a;
+    --text-main: #f1f5f9;
+    --text-muted: #94a3b8;
+    --accent-color: #38bdf8;
+    --border-color: #1e293b;
+    --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+    --hover-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.5);
+    --glass-bg: rgba(15, 23, 42, 0.85);
+}
+
+/* 1. BODY & MAIN BACKGROUND */
+body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: linear-gradient(rgba(2, 6, 23, 0.7), rgba(2, 6, 23, 0.7)), 
+                url('inside bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: var(--text-main);
+    line-height: 1.6;
+    margin: 0;
+    min-height: 100vh;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* 2. HEADER */
+.header-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px 30px;
+    text-align: center;
+}
+
+.header-container h1 {
+    font-size: 65px;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    margin: 10px 0 0 0;
+    color: #fff;
+}
+
+.logo {
+    height: 70px;
+    filter: drop-shadow(0 0 15px rgba(37, 99, 235, 0.3));
+}
+
+/* 3. HERO + SEARCH SECTION */
+.main-hero-section {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1050px;
+    margin: 0 auto 50px auto;
+    background: var(--glass-bg);
+    backdrop-filter: blur(15px);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: var(--hover-shadow);
+    border: 1px solid var(--border-color);
+}
+
+.hero-intro {
+    flex: 1.1;
+    min-width: 320px;
+    background-image: url('bg job.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 400px;
+}
+
+.hero-overlay {
+    background: rgba(0, 30, 80, 0.5);
+    height: 100%;
+    padding: 45px;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.hero-content h2 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.search-side {
+    flex: 0.9;
+    min-width: 320px;
+    padding: 45px;
+    display: flex;
+    align-items: center;
+}
+
+.search-box {
+    width: 100%;
+}
+
+.search-box h3 {
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+/* 4. INPUTS & BUTTONS (FIXED BOX SIZE) */
+input {
+    width: 100%;
+    box-sizing: border-box; /* Ito ang nag-fix para hindi lumampas ang box */
+    padding: 18px 25px;
+    border-radius: 14px;
+    border: 2px solid var(--border-color);
+    background: var(--card-bg);
+    color: var(--text-main);
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+.button-group {
+    display: flex;
+    gap: 12px;
+}
+
+.search-btn, .all-btn, .back-btn {
+    flex: 1;
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    border: none;
+    text-align: center;
+}
+
+.search-btn {
+    background: var(--accent-color);
+    color: white;
+}
+
+.all-btn {
+    background: var(--border-color);
+    color: var(--text-main);
+}
+
+.back-btn {
+    background: var(--accent-color);
+    color: white;
+    max-width: 200px;
+    margin-bottom: 20px;
+}
+
+.search-btn:hover, .all-btn:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.1);
+}
+
+/* 5. RESULTS VIEW */
+#results-view {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.results-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.job-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow);
+    transition: 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.job-card:hover {
+    transform: scale(1.02);
+    border-color: var(--accent-color);
+    box-shadow: var(--hover-shadow);
+}
+
+/* 6. CAREER TIPS & FOOTER (FIXED CENTERING) */
+.career-tips {
+    max-width: 1050px;
+    margin: 80px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.tip-card {
+    background: var(--glass-bg);
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid var(--border-color);
+    text-align: left;
+}
+
+.site-footer {
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    padding: 60px 20px 30px;
+    margin-top: 100px;
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* I-center ang buong footer content */
+}
+
+.footer-container {
+    width: 100%;
+    max-width: 1050px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-bottom {
+    width: 100%;
+    text-align: center; /* Ito ang nag-fix sa All Rights Reserved */
+    margin-top: 40px;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .main-hero-section { flex-direction: column; margin: 20px; }
+    .header-container h1 { font-size: 45px; }
+    .hero-intro { min-height: 250px; }
+    .footer-container { flex-direction: column; text-align: center; }
+}

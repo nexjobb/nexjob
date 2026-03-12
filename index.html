@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexJob | Your Remote Career Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button class="theme-btn" id="themeToggle" onclick="toggleTheme()">🌙</button>
+
+<header class="header-container">
+    <a href="#" onclick="backToMain()" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 15px; justify-content: center;">
+        <img src="logo.png" alt="Logo" class="logo">
+        <h1>NexJob</h1>
+    </a>
+</header>
+
+<main class="content-wrapper">
+    
+    <section id="home-view">
+        <div class="main-hero-section">
+            <div class="hero-intro">
+                <div class="hero-overlay">
+                    <div class="hero-content">
+                        <h2>Find Your Next Career Move</h2>
+                        <p>Connecting talented professionals with the best remote opportunities worldwide.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="search-side">
+                <div class="search-box">
+                    <h3>Start Your Journey</h3>
+                    <input type="text" id="searchInput" placeholder="Search for your dream remote job...">
+                    <div class="button-group">
+                        <button class="search-btn" onclick="searchJobs()">Search Jobs</button>
+                        <button class="all-btn" onclick="getAllJobs()">Display All</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="career-tips" id="careerTips">
+            <h2>Career Tips</h2>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <h3>How to Write a Good Resume</h3>
+                    <p>Learn the essential tips for creating a resume that attracts recruiters.</p>
+                </div>
+                <div class="tip-card">
+                    <h3>Best Remote Jobs in 2026</h3>
+                    <p>Explore the most in-demand remote jobs this year.</p>
+                </div>
+                <div class="tip-card">
+                    <h3>Top Skills for Developers</h3>
+                    <p>Discover the most valuable technical skills needed today.</p>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <section id="results-view" style="display: none;">
+        <div class="results-controls">
+            <button class="back-btn" onclick="backToMain()">← Back to Home</button>
+            <h2 id="results-title">Search Results</h2>
+        </div>
+
+        <div id="jobs-container">
+            <div id="jobs"></div>
+            <div id="pagination" class="pagination-container"></div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-section">
+            <h3>NexJob</h3>
+            <p>Your gateway to discovering remote opportunities around the world.</p>
+        </div>
+        <div class="footer-section">
+            <h4>Company</h4>
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+        </div>
+        <div class="footer-section">
+            <h4>Follow Us</h4>
+            <a href="#">Facebook</a>
+            <a href="#">LinkedIn</a>
+        </div>
+    </div>
+    <p class="footer-bottom"> © 2026 NexJob. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
